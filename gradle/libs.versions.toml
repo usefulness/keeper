@@ -1,13 +1,13 @@
 [versions]
 google-agp = "9.5.3"
-maven-kotlin = "2.4.21"
+maven-kotlin = "2.5.0"
 gradle-starter = "0.101.0"
 java-compilation = "27"
 maven-vanniktech-publish = "0.37.0"
 maven-dokka = "2.3.0"
 gradle-pluginpublish = "2.2.1"
 maven-ktlint = "1.8.0"
-google-r8 = "9.1.31"
+google-r8 = "9.5.34"
 
 [libraries]
 agp-api = { module = "com.android.tools.build:gradle-api", version.ref = "google-agp" }
